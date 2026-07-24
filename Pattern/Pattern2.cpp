@@ -298,7 +298,8 @@ int main() {
       //   AlphabetT(n); //14  
         // TAlphabet(n); //15
        // Same_Row_Alphabet(n); //16
-       ABC_CenterT(n); //17
+       //ABC_CenterT(n); //17
+        
     }
     return 0;
 } 
