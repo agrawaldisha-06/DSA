@@ -275,10 +275,22 @@ void ABC_CenterT(int n)
     }
 }
 
+void Ese_Start_Triangle(int n)   
+{            
+    for(int i= 0; i<n; i++)
+    {   
+        for(char ch='E'- i ; ch<='E'; ch++)
+        {
+            cout<<ch<< " ";
+        }
+        cout<<endl;
+    }
+}
+
 int main() {
     int t;
     cin >> t;
-    cout<< " Enter the number of test cases: " << t << endl;
+    cout<< " Enter the number of test cases: " << t << endl; 
     for( int i= 0; i<t; i++){
         int n;
         cin >> n;
@@ -299,7 +311,7 @@ int main() {
         // TAlphabet(n); //15
        // Same_Row_Alphabet(n); //16
        //ABC_CenterT(n); //17
-        
+       Ese_Start_Triangle(n); //18
     }
     return 0;
 } 
