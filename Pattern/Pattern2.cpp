@@ -332,6 +332,51 @@ void Window_Diamond(int n)
     }  
 }
 
+void Two_Half_Diamond(int n)
+{
+    //UPPER HALF
+    for(int i = 0 ; i<n ; i++)
+    {
+        //STARS
+        for(int j = 0 ; j<=i ; j++)
+        {
+            cout<<"*";
+        }
+        //SPACES
+        for(int k = 0 ; k<2*(n-i-1) ; k++)
+        {
+            cout<<" ";
+        }
+        //STARS
+        for(int j = 0 ; j<=i ; j++)
+        {
+            cout<<"*";
+        }
+        cout<<endl;
+    }
+    //LOWER HALF
+    for(int i = 1 ; i < n ; i++)
+    {
+        //STARS
+        for(int j = n-i ; j>=1; j--)
+        {
+            cout<<"*";
+        }
+        //SPACES
+        for(int k = 0 ; k<2*i ; k++)
+        {
+            cout<<" ";
+        }
+        //STARS
+        for(int j = n-i ; j>=1 ; j--)
+        {
+            cout<<"*";
+        }
+        cout<<endl;
+    }
+
+}
+
 int main() {
     int t;
     cin >> t;
@@ -357,7 +402,8 @@ int main() {
        // Same_Row_Alphabet(n); //16
        //ABC_CenterT(n); //17
        //Ese_Start_Triangle(n); //18
-       Window_Diamond(n); //19
+     //  Window_Diamond(n); //19
+        Two_Half_Diamond(n); //20
     }
     return 0;
 } 
