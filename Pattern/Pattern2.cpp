@@ -287,6 +287,51 @@ void Ese_Start_Triangle(int n)
     }
 }
 
+void Window_Diamond(int n)
+{
+    //UPPER HALF
+    for(int i=0 ; i<n ; i++)
+    {
+        //STARS
+        for(int j = n-i ; j>=1 ; j--)
+        {
+            cout<<"*";
+        }
+        //SPACES
+        for(int k = 0 ; k<2*i ; k++)
+        {
+            cout<<" ";
+        }
+        //STARS
+         for(int j = n-i ; j>=1 ; j--)
+        {
+            cout<<"*";
+        }
+        cout<<endl;
+    }
+
+    //LOWER HALF
+    for(int i = 0 ; i<n ; i++)
+    {
+        //STARS
+        for(int j = 0 ; j<=i ; j++)
+        {
+            cout<<"*";
+        }
+        //SPACES
+        for(int k = 0 ; k<2*(n-i-1) ; k++)
+        {
+            cout<<" ";
+        }
+        //STARS
+        for(int j = 0 ; j<=i ; j++)
+        {
+            cout<<"*";
+        }
+        cout<<endl;
+    }  
+}
+
 int main() {
     int t;
     cin >> t;
@@ -311,7 +356,8 @@ int main() {
         // TAlphabet(n); //15
        // Same_Row_Alphabet(n); //16
        //ABC_CenterT(n); //17
-       Ese_Start_Triangle(n); //18
+       //Ese_Start_Triangle(n); //18
+       Window_Diamond(n); //19
     }
     return 0;
 } 
