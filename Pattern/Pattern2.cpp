@@ -377,6 +377,20 @@ void Two_Half_Diamond(int n)
 
 }
 
+void Square_Border(int n)
+{
+    for(int i= 0 ; i< n ; i++)
+    {
+        for(int j=0 ; j<n ; j++)
+        {
+            if( i == 0 || j==0 || i==n-1 || j==n-1)
+                cout<<"*";
+            else cout<<" ";
+        }
+        cout<<endl;
+    }
+}
+
 int main() {
     int t;
     cin >> t;
@@ -403,7 +417,8 @@ int main() {
        //ABC_CenterT(n); //17
        //Ese_Start_Triangle(n); //18
      //  Window_Diamond(n); //19
-        Two_Half_Diamond(n); //20
+       // Two_Half_Diamond(n); //20
+       Square_Border(n); //21
     }
     return 0;
 } 
