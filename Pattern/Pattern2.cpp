@@ -391,6 +391,22 @@ void Square_Border(int n)
     }
 }
 
+void Number_Border(int n)
+{
+    for(int i = 1 ; i<=2*n-1 ; i++)      //CENTRIC NO PATTERN
+    {
+        for(int j= 1; j<= 2*n-1 ; j++)
+        {
+            int  top = i-1 ;
+            int  left = j-1 ;
+            int  bottom =( (2*n)-1)-j;
+            int  right = ((2*n)-1)-i ;
+           cout<< n - min(min(left,right),min(top,bottom));
+        }
+        cout<<endl ; 
+    }
+}
+
 int main() {
     int t;
     cin >> t;
@@ -418,7 +434,8 @@ int main() {
        //Ese_Start_Triangle(n); //18
      //  Window_Diamond(n); //19
        // Two_Half_Diamond(n); //20
-       Square_Border(n); //21
+      // Square_Border(n); //21
+        Number_Border(n) ; //22    //CENTRIC NO PATTERN
     }
     return 0;
 } 
